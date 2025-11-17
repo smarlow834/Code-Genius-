@@ -1,0 +1,5 @@
+{
+  "name": "Code Genius",
+  "description": "An AI-powered assistant to help you generate code for games and applications. Describe your idea, choose a language, and let the AI write the code for you.",
+  "requestFramePermissions": []
+}
